@@ -1,0 +1,36 @@
+{
+  "app": ".venv/bin/python app.py",
+  "watch": {
+    "include": [
+      "**"
+    ],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "requirements*.txt",
+      ".venv",
+      "**/__pycache__",
+      "tests"
+    ]
+  },
+  "context": {
+    "service_name": "express-sample-service",
+    "cluster_name": "express-mode-cluster",
+    "container_port": 8080,
+    "cpu": "512",
+    "memory": "1024",
+    "image_tag": "latest",
+    "health_check_path": "/ping",
+    "public_endpoint": true,
+    "min_tasks": 2,
+    "max_tasks": 10,
+    "cpu_target_utilization": 70,
+    "scale_out_hour": 8,
+    "scale_in_hour": 22,
+    "peak_min_tasks": 5,
+    "enable_vpc_flow_logs": false,
+    "alarm_5xx_threshold": 10,
+    "alarm_response_time_seconds": 2,
+    "@aws-cdk/core:defaultCrossStackReferences": "strong"
+  }
+}

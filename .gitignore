@@ -1,0 +1,33 @@
+# CDK
+cdk.out/
+cdk.context.json
+.cdk.staging/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Node (CDK CLI, if installed locally)
+node_modules/
+package-lock.json
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Kiro (local spec/steering files, not for publication)
+.kiro/
+
+# Logs and build artifacts
+*.log
+build.log

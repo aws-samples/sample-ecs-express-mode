@@ -1,0 +1,6 @@
+# Pinned: CfnExpressGatewayService property and attribute names were verified
+# against this exact aws-cdk-lib version. Do not float this version without
+# re-running `cdk synth` (see docs/verification.md). Every dependency is pinned to an
+# exact version so installs are repeatable.
+aws-cdk-lib==2.270.0
+constructs==10.8.1
