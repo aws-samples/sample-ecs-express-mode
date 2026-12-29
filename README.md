@@ -1,7 +1,7 @@
 # ECS Express Mode CDK reference implementation
 
 A deployable AWS CDK (Python) reference implementation that accompanies the blog post
-"Deploy ECS Express Mode services with complementary resources using AWS CDK". It
+"Deploy Amazon ECS Express Mode with complementary resources using AWS CDK". It
 deploys an
 [Amazon ECS Express Mode](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-overview.html)
 service into a VPC that you define in code, using the native Express Mode network
@@ -27,7 +27,7 @@ The following diagram shows the architecture this reference implementation deplo
 
 ![Architecture diagram](docs/architecture.jpg)
 
-*Figure 1: An ECS Express Mode service in a CDK-defined VPC, with AWS WAF, scheduled scaling, and a CloudWatch dashboard defined alongside it*
+*Figure 1: An Amazon ECS Express Mode service in an AWS CDK-defined VPC, with AWS WAF, scheduled scaling, and a CloudWatch dashboard alongside it*
 
 The architecture includes these components:
 
@@ -46,8 +46,7 @@ The architecture includes these components:
   interpreter, because `cdk.json` runs the app as `.venv/bin/python app.py`. If your
   default `python3` is older, create the environment with an explicit interpreter, for
   example `python3.12 -m venv .venv`.
-- Node.js 20 or 22 and the AWS CDK CLI (verified with CLI `2.1132.0`). Newer Node
-  releases print an end-of-life warning from the CDK CLI but still work.
+- Node.js 22 or 24 and the AWS CDK CLI (verified with CLI `2.1132.0`)
 - A running container builder: Docker, or [Finch](https://github.com/runfinch/finch).
   With Finch, start the VM once before you build: `finch vm init && finch vm start`
   (if `finch vm init` reports a disk already exists but `finch vm status` is
